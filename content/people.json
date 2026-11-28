@@ -1,0 +1,151 @@
+{
+  "director": {
+    "name": "Wonjoon Kim, Ph.D.",
+    "email": "wjkim@dongduk.ac.kr",
+    "office": "Humanities Building, Room 621",
+    "positions": [
+      {
+        "period": "2021 – present",
+        "role": "Assistant Professor, Division of Future Convergence (HCI Science Major), Dongduk Women’s University"
+      },
+      {
+        "period": "2019 – 2021",
+        "role": "Assistant Professor, Department of Industrial and Management Engineering, Sungkyul University"
+      },
+      {
+        "period": "2020 – 2021",
+        "role": "Director, The Research Institute of AI Management & Technology, Sungkyul University"
+      },
+      {
+        "period": "2018 – 2019",
+        "role": "Visiting Research Scholar, North Carolina State University"
+      },
+      {
+        "period": "2017 – 2018",
+        "role": "Postdoctoral Fellow, Institute of Engineering Research, Seoul National University"
+      },
+      {
+        "period": "2017",
+        "role": "Ph.D., Department of Industrial Engineering, Seoul National University"
+      }
+    ],
+    "orcid": "https://orcid.org/0000-0001-5177-8072",
+    "department": "https://hcis.dongduk.ac.kr/myboard/myboard2",
+    "bio": "Wonjoon Kim brings together human factors, affective computing and data science to understand human experiences and develop dependable intelligent systems. His research spans multimodal user-state estimation, driver–automation interaction, data-driven UX evaluation and the integrity of AI training data.",
+    "image": "assets/images/people/wonjoon-kim.jpg",
+    "scholar": "https://scholar.google.com/citations?user=lDC0MbUAAAAJ",
+    "cv": "",
+    "phone": "+82-2-940-4766",
+    "photo_note": "Portrait from the legacy website screenshot; replace with approved high-resolution original.",
+    "role": "Assistant Professor · Director, HEDI Lab",
+    "affiliation": "HCI Science Major, Dongduk Women’s University",
+    "degree": "Ph.D. in Industrial Engineering, Seoul National University (2017)",
+    "interests": [
+      "Affective Computing",
+      "Human-Centered Data Analysis",
+      "Human–Robot Interaction",
+      "Autonomous Driving",
+      "Data-Driven UX",
+      "Trustworthy AI"
+    ],
+    "profile_sources": [
+      {
+        "label": "University faculty directory",
+        "url": "https://hcis.dongduk.ac.kr/myboard/myboard2"
+      },
+      {
+        "label": "2026 author biography",
+        "url": "https://doi.org/10.1080/10447318.2026.2732427"
+      }
+    ],
+    "scopus": ""
+  },
+  "researchers": [],
+  "alumni": [
+    {
+      "name": "Yeeun Park",
+      "education": "B.S. in Division of Future Convergence (HCI Science Major), 2022–2027 (expected)",
+      "interests": [
+        "HCI/UX",
+        "Big Data, Data Analysis"
+      ],
+      "image": "assets/images/alumni/yeeun-park.jpg",
+      "current_position": "",
+      "email": "",
+      "profile_url": "",
+      "stage": "graduating",
+      "id": "yeeun-park",
+      "public": true,
+      "research_projects": [],
+      "graduation_year": 2027,
+      "graduation_status": "expected"
+    },
+    {
+      "name": "Yunsu Kim",
+      "education": "B.S. in Division of Future Convergence (HCI Science Major), 2022–2027 (expected)",
+      "interests": [
+        "HCI/UX",
+        "Text mining"
+      ],
+      "image": "assets/images/alumni/yunsu-kim.jpg",
+      "current_position": "",
+      "email": "",
+      "profile_url": "",
+      "stage": "graduating",
+      "id": "yunsu-kim",
+      "public": true,
+      "research_projects": [],
+      "graduation_year": 2027,
+      "graduation_status": "expected"
+    },
+    {
+      "name": "Jieun Jo",
+      "education": "B.S. in Industrial and Management Engineering, Sungkyul University, 2018–2022",
+      "interests": [
+        "Artificial Intelligence",
+        "Big Data, Data Analysis",
+        "C++, Java"
+      ],
+      "image": "assets/images/alumni/jieun-jo.jpg",
+      "current_position": "",
+      "email": "",
+      "profile_url": "",
+      "stage": "alumni",
+      "id": "jieun-jo",
+      "public": true,
+      "research_projects": [],
+      "graduation_year": 2022,
+      "graduation_status": "legacy"
+    },
+    {
+      "name": "Chae Lim Kim",
+      "education": "B.S. in Industrial and Management Engineering, Sungkyul University, 2018–2023",
+      "interests": [
+        "Data-driven SCM",
+        "Statistical modelling"
+      ],
+      "image": "assets/images/alumni/chae-lim-kim.jpg",
+      "current_position": "",
+      "email": "",
+      "profile_url": "",
+      "stage": "alumni",
+      "id": "chae-lim-kim",
+      "public": true,
+      "research_projects": [],
+      "graduation_year": 2023,
+      "graduation_status": "legacy"
+    }
+  ],
+  "recruitment": {
+    "title": "Research opportunities",
+    "text": "We welcome inquiries from students interested in human factors, HCI, data science and AI. Please contact the director to discuss potential research opportunities.",
+    "interests": [
+      "Human–robot interaction and multimodal analysis",
+      "Autonomous driving and human factors",
+      "Data-driven user experience",
+      "AI safety and trustworthy machine learning"
+    ],
+    "guidance": "In your email, briefly describe your academic background, research interests and relevant coursework or projects.",
+    "note": "Opportunities depend on current project needs and supervision availability."
+  }
+}

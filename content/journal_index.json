@@ -1,0 +1,744 @@
+{
+  "as_of": "2026-11-27",
+  "scope": "Journal-level source evidence; historical coverage intervals refer to database coverage, not necessarily admission dates. No article-level accession audit.",
+  "journals": {
+    "trf": {
+      "title": "Transportation Research Part F: Psychology and Behaviour",
+      "issn": [
+        "1369-8478",
+        "1873-5517"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": 2010,
+        "Scopus": 1998
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar.korea.ac.kr/journal/ba4d1e12-1c59-4df5-b8af-dafe276c62cc"
+      ],
+      "notes": "Directory lists coverage through 2026. Bibliographic year 2027 is a future volume; 2027 article-level indexing is not yet certified."
+    },
+    "ijhci": {
+      "title": "International Journal of Human–Computer Interaction",
+      "issn": [
+        "1044-7318",
+        "1532-7590"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1994,
+        "SSCI": 1994,
+        "Scopus": 1999
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-d7c2-7ede-9f0e-7598086dd976"
+      ],
+      "notes": ""
+    },
+    "tip": {
+      "title": "Traffic Injury Prevention",
+      "issn": [
+        "1538-9588",
+        "1538-957X"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": null,
+        "SSCI": null,
+        "Scopus": 2002
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Publisher and secondary directory",
+      "sources": [
+        "https://www.tandfonline.com/journals/gcpi20/about-this-journal",
+        "https://journalindexes.com/traffic-injury-prevention-1538957X/",
+        "https://topj.lib.whu.edu.cn/show.asp?cat=zk&id=5469"
+      ],
+      "notes": "Publisher confirms current SCIE and SSCI; Wuhan University library confirms both in 2024 JCR. Exact continuous historical coverage interval not independently established."
+    },
+    "ergonomics": {
+      "title": "Ergonomics",
+      "issn": [
+        "0014-0139",
+        "1366-5847"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1970,
+        "SSCI": 1970,
+        "Scopus": 1957
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7a-30da-71c4-a7a0-ed3c0675c3a4"
+      ],
+      "notes": ""
+    },
+    "bmc-psych": {
+      "title": "BMC Psychology",
+      "issn": [
+        "2050-7283"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": 2021,
+        "Scopus": 2013
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar.korea.ac.kr/journal/2e435358-9f99-4555-82a0-2edb00681138",
+        "https://mjl.clarivate.com/home?hide_exact_match_fl=true&issn=2050-7283"
+      ],
+      "notes": ""
+    },
+    "srep": {
+      "title": "Scientific Reports",
+      "issn": [
+        "2045-2322"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2011,
+        "Scopus": 2011
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-4850-7651-a6bf-c2e147812678"
+      ],
+      "notes": ""
+    },
+    "sage-open": {
+      "title": "SAGE Open",
+      "issn": [
+        "2158-2440"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": 2016,
+        "Scopus": 2011
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-8ed8-7883-bacf-70dd4ef9745d"
+      ],
+      "notes": ""
+    },
+    "applsci": {
+      "title": "Applied Sciences (Basel)",
+      "issn": [
+        "2076-3417"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2011,
+        "Scopus": 2011
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-6733-7b9f-be4f-4e639e201b3a",
+        "https://www.mdpi.com/about/journals/sci"
+      ],
+      "notes": "Publisher lists SCIE admission in February 2015; institutional directory lists coverage from 2011. All included papers postdate admission. Editorial is counted separately."
+    },
+    "heliyon": {
+      "title": "Heliyon",
+      "issn": [
+        "2405-8440"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2021,
+        "Scopus": 2015
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional directory and independent reporting",
+      "sources": [
+        "https://scholar.pusan.ac.kr/journals/97682/",
+        "https://retractionwatch.com/2026/08/07/clarivate-removes-hold-mega-journal-heliyon-after-internal-audit/"
+      ],
+      "notes": "WoS on hold from September 2024; hold lifted May 2026, missing coverage reported backfilled by August 2026. Individual article accession numbers not checked."
+    },
+    "digital-health": {
+      "title": "DIGITAL HEALTH",
+      "issn": [
+        "2055-2076"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2020,
+        "SSCI": 2020,
+        "Scopus": 2018
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-a7d3-785c-aafb-6939cc374280"
+      ],
+      "notes": ""
+    },
+    "applerg": {
+      "title": "Applied Ergonomics",
+      "issn": [
+        "0003-6870",
+        "1872-9126"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1970,
+        "SSCI": 1970,
+        "Scopus": 1969
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-b199-7fb4-be76-e44b4d52e24a"
+      ],
+      "notes": ""
+    },
+    "ijie": {
+      "title": "International Journal of Industrial Ergonomics",
+      "issn": [
+        "0169-8141",
+        "1872-8219"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1994,
+        "SSCI": 1994,
+        "Scopus": 1986
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7a-3688-7865-999d-fe46978fc074"
+      ],
+      "notes": ""
+    },
+    "jpa": {
+      "title": "Journal of Physiological Anthropology",
+      "issn": [
+        "1880-6791",
+        "1880-6805"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": null,
+        "Scopus": 2006
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "ISSN Centre and secondary directory",
+      "sources": [
+        "https://journalindexes.com/journal-of-physiological-anthropology-18806791/",
+        "https://portal.issn.org/resource/ISSN/1880-6805"
+      ],
+      "notes": "Current SCIE status is supported by the directory; SCIE coverage of the 2019 issue has not been independently confirmed."
+    },
+    "jer-kuwait": {
+      "title": "Journal of Engineering Research (Kuwait)",
+      "issn": [
+        "2307-1877",
+        "2307-1885"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2013,
+        "Scopus": 2013
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-5a16-7c2e-acb7-447fff729bd6"
+      ],
+      "notes": "Matched to Kuwait journal by ISSN, not similarly titled journals."
+    },
+    "dta": {
+      "title": "Data Technologies and Applications",
+      "issn": [
+        "2514-9288",
+        "2514-9318"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": null,
+        "SSCI": null,
+        "Scopus": 2018
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Research institution and secondary directories",
+      "sources": [
+        "https://repository.gsi.de/record/217040",
+        "https://www.scimagojr.com/journalsearch.php?clean=0&q=21100857955&tip=sid",
+        "https://ouci.dntb.gov.ua/en/works/7AZYeJB4/",
+        "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2019/ser-SSCI-tuje.html"
+      ],
+      "notes": "2019 SSCI annual list confirms SSCI; Scopus coverage starts 2018. Current SCIE status is confirmed, but 2019 SCIE edition coverage is not independently established.",
+      "confirmed_years": {
+        "SSCI": [
+          2019
+        ]
+      }
+    },
+    "aa": {
+      "title": "Anthropologischer Anzeiger",
+      "issn": [
+        "0003-5548",
+        "2363-7099"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": null,
+        "Scopus": 1971
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Library catalogue and secondary directory",
+      "sources": [
+        "https://plus-legacy.cobiss.net/cobiss/adz/en/bib/24975360?ds=true",
+        "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2023/ser-SSCI-tuje.html",
+        "https://www.wos-journal.info/journalid/1851",
+        "https://home.izum.si/COBISS/bibliografije/seznami_za_mednarodne_baze/2019/ser-SSCI-tuje.html",
+        "https://www.scimagojr.com/journalsearch.php?clean=0&q=33257&tip=sid"
+      ],
+      "notes": "SSCI in the 2019 and 2023 annual COBISS lists and current directory; Scimago reports Scopus coverage 1971–2025. First SSCI coverage year not inferred.",
+      "confirmed_years": {
+        "SSCI": [
+          2019,
+          2023
+        ]
+      }
+    },
+    "jflm": {
+      "title": "Journal of Forensic and Legal Medicine",
+      "issn": [
+        "1752-928X",
+        "1878-7487"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2008,
+        "Scopus": 2007
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-3fd2-7a04-ab50-52f75650c41f"
+      ],
+      "notes": ""
+    },
+    "jkdas": {
+      "title": "Journal of the Korean Data Analysis Society",
+      "issn": [
+        "1229-2354",
+        "2733-9173"
+      ],
+      "current_indexes": [
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "KCI": 2005
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Official KCI and institutional directory",
+      "sources": [
+        "https://www.kci.go.kr/kciportal/mobile/po/search/poCitaView.kci?sereId=000930",
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-5ada-73e3-ae24-58a46dad7354"
+      ],
+      "notes": "No WoS or Scopus status established in reviewed sources."
+    },
+    "iems": {
+      "title": "Industrial Engineering & Management Systems",
+      "issn": [
+        "1598-7248",
+        "2234-6473"
+      ],
+      "current_indexes": [
+        "ESCI",
+        "Scopus",
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "ESCI": 2021,
+        "Scopus": 2014,
+        "KCI": 2010
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-6b95-73fc-ba6e-6bd7612fb9c5",
+        "https://koreascience.kr/publisher/kiie.pub?lang=en"
+      ],
+      "notes": "ESCI, Scopus and KCI are concurrent; ESCI is not SCIE."
+    },
+    "jkiie": {
+      "title": "Journal of the Korean Institute of Industrial Engineers",
+      "issn": [
+        "1225-0988",
+        "2234-6457"
+      ],
+      "current_indexes": [
+        "KCI",
+        "KCI Excellent"
+      ],
+      "coverage_start_year": {
+        "KCI": 2001,
+        "KCI Excellent": 2016
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Official KCI and KISTI KoreaScience",
+      "sources": [
+        "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000227",
+        "https://koreascience.kr/publisher/kiie.pub?lang=en"
+      ],
+      "notes": "KCI from July 2001; KCI Excellent from January 2016. Distinct from IEMS."
+    },
+    "jksqm": {
+      "title": "Journal of the Korean Society for Quality Management",
+      "issn": [
+        "1229-1889",
+        "2287-9005"
+      ],
+      "current_indexes": [
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "KCI": 2017
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Official KCI",
+      "sources": [
+        "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?sereId=000306"
+      ],
+      "notes": "Current KCI period starts July 2017, not necessarily first-ever indexing."
+    },
+    "drat": {
+      "title": "Disability and Rehabilitation: Assistive Technology",
+      "issn": [
+        "1748-3107",
+        "1748-3115"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": null,
+        "Scopus": 2006
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Publisher, institutional library and Scimago",
+      "sources": [
+        "https://www.tandfonline.com/journals/iidt20/about-this-journal",
+        "https://topj.lib.whu.edu.cn/show.asp?cat=ssci&id=4363",
+        "https://www.scimagojr.com/journalsearch.php?clean=0&q=11700154372&tip=sid"
+      ],
+      "notes": "2024 JCR SSCI listing confirmed via Wuhan University Library; Scopus coverage 2006–2026 via Scimago; current publisher confirms both.",
+      "confirmed_years": {
+        "SSCI": [
+          2024
+        ]
+      }
+    },
+    "biosensors": {
+      "title": "Biosensors",
+      "issn": [
+        "2079-6374"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2011,
+        "Scopus": 2011
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Publisher history",
+      "sources": [
+        "https://www.mdpi.com/journal/biosensors/history"
+      ],
+      "notes": "Publisher reports admission to SCIE in 2019, Scopus in 2013, with coverage from volume 1."
+    },
+    "sensors": {
+      "title": "Sensors",
+      "issn": [
+        "1424-8220"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2004,
+        "Scopus": 2001
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Publisher history and index directory",
+      "sources": [
+        "https://www.mdpi.com/journal/sensors/indexing",
+        "https://www.mdpi.com/journal/sensors%20/history"
+      ],
+      "notes": "Publisher records SCIE coverage from 2004 and Scopus coverage from volume 1 (2001); Scopus admission in 2011."
+    },
+    "jrcs": {
+      "title": "Journal of Retailing and Consumer Services",
+      "issn": [
+        "0969-6989",
+        "1873-1384"
+      ],
+      "current_indexes": [
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SSCI": 2015,
+        "Scopus": 1994
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e7b-8783-7104-82f3-300b2e908aa3"
+      ],
+      "notes": ""
+    },
+    "kbs": {
+      "title": "Knowledge-Based Systems",
+      "issn": [
+        "0950-7051",
+        "1872-7409"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1991,
+        "Scopus": 1987
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/en/journals/019f8e7a-719e-71ab-87c5-80fcc3795239"
+      ],
+      "notes": "Venue coverage only; accepted paper is not a published indexed article."
+    },
+    "ecra": {
+      "title": "Electronic Commerce Research and Applications",
+      "issn": [
+        "1567-4223",
+        "1873-7846"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "SSCI",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2010,
+        "SSCI": 2010,
+        "Scopus": 2002
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://gachon.scholarworks.kr/journal/e4c759de-e8a4-4427-970c-462b5889d3fa"
+      ],
+      "notes": ""
+    },
+    "aai": {
+      "title": "Applied Artificial Intelligence",
+      "issn": [
+        "0883-9514",
+        "1087-6545"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 1991,
+        "Scopus": 1987
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/en/journals/019f8e79-b150-7ef1-90e9-901d5dab677a",
+        "https://www.tandfonline.com/action/journalInformation?journalCode=uaai20"
+      ],
+      "notes": ""
+    },
+    "kjpp": {
+      "title": "Korean Journal of Physiology & Pharmacology",
+      "issn": [
+        "1226-4512",
+        "2093-3827"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus",
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2008,
+        "Scopus": 1997,
+        "KCI": 2004
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-3a84-78c8-831e-1893f466be02"
+      ],
+      "notes": ""
+    },
+    "hcis": {
+      "title": "Human-centric Computing and Information Sciences",
+      "issn": [
+        "2192-1962"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus",
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2017,
+        "Scopus": 2011,
+        "KCI": 2024
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://gachon.scholarworks.kr/journal/7a8ffd82-a215-4a77-8313-0863dc418cee",
+        "https://scholar2.pusan.ac.kr/en/journals/019f8e7b-7d1e-7c76-a07c-b9ec0c8ed584"
+      ],
+      "notes": "Conservative overlap of listed SCIE periods used. KCI coverage listed from 2024; not attributed to the 2021 paper."
+    },
+    "ieee-access": {
+      "title": "IEEE Access",
+      "issn": [
+        "2169-3536"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2013,
+        "Scopus": 2013
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Institutional journal directory",
+      "sources": [
+        "https://scholar2.pusan.ac.kr/en/journals/019f8e7b-6b5e-7317-8823-58ed35f7386e",
+        "https://ieeeaccess.ieee.org/about/bibliometrics/"
+      ],
+      "notes": ""
+    },
+    "mathematics": {
+      "title": "Mathematics",
+      "issn": [
+        "2227-7390"
+      ],
+      "current_indexes": [
+        "SCIE",
+        "Scopus"
+      ],
+      "coverage_start_year": {
+        "SCIE": 2013,
+        "Scopus": 2013
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Publisher history and index directory",
+      "sources": [
+        "https://www.mdpi.com/journal/Mathematics/indexing",
+        "https://www.mdpi.com/journal/mathematics/history"
+      ],
+      "notes": "Publisher records SCIE admission in 2018 and Scopus in 2017, both covering volume 1 (2013)."
+    },
+    "jesk": {
+      "title": "Journal of the Ergonomics Society of Korea (대한인간공학회지)",
+      "issn": [
+        "1229-1684",
+        "2093-8462"
+      ],
+      "current_indexes": [
+        "KCI"
+      ],
+      "coverage_start_year": {
+        "KCI": 2005
+      },
+      "checked_on": "2026-11-27",
+      "evidence_type": "Official KCI and institutional directory",
+      "sources": [
+        "https://www.kci.go.kr/kciportal/po/search/poCitaView.kci?from=sereDetail&sereId=000286",
+        "https://scholar2.pusan.ac.kr/journals/019f8e79-6c4d-7743-8beb-6afb04b3a8d5"
+      ],
+      "notes": "No WoS or Scopus status established in reviewed sources."
+    }
+  }
+}

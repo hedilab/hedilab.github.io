@@ -1,0 +1,30 @@
+{
+  "active": "experience-bridge",
+  "status": "Provisional — awaiting lab approval",
+  "candidates": [
+    {
+      "id": "experience-bridge",
+      "name": "Experience Bridge",
+      "concept": "Human experience and connected data meet in a shared H-shaped symbol."
+    },
+    {
+      "id": "converging-signals",
+      "name": "Converging Signals",
+      "concept": "Two complementary domains converge on an intelligent center."
+    },
+    {
+      "id": "hedi-monogram",
+      "name": "HEDI Monogram",
+      "concept": "Compact architectural H and I letterforms linked by an accent."
+    }
+  ],
+  "palette": {
+    "navy": "#112D3C",
+    "teal": "#08756D",
+    "mint": "#A7E0CD",
+    "ink": "#172B36",
+    "muted": "#48606B",
+    "wash": "#F5F8F7",
+    "white": "#FFFFFF"
+  }
+}

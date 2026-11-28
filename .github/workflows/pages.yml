@@ -1,0 +1,72 @@
+name: Build and deploy HEDI Lab
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hedi-pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    permissions:
+      contents: read
+      pages: read
+    runs-on: ubuntu-latest
+    env:
+      HEDI_DEPLOY: ${{ github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && vars.HEDI_AUTO_DEPLOY == 'true')) }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Generate research SVGs
+        run: python make_figures.py
+      - name: Derive journal index groups and audit tables
+        run: python journal_index.py
+      - name: Validate deployment metadata and preview modes
+        run: python tests/deployment_check.py
+      - name: Configure Pages
+        id: pages
+        if: env.HEDI_DEPLOY == 'true'
+        uses: actions/configure-pages@v5
+      - name: Build static website
+        env:
+          HEDI_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          HEDI_SITE_MODE: ${{ env.HEDI_DEPLOY == 'true' && vars.HEDI_SITE_MODE == 'production' && 'production' || 'preview' }}
+        run: python build.py
+      - name: Validate content and internal links
+        run: python verify.py
+      - name: Validate public payload
+        run: python tests/public_payload_check.py
+      - name: Verify content update workflow
+        run: python tests/content_update_check.py
+      - name: Verify local HTTP paths
+        run: python tests/http_check.py
+      - name: Upload Pages artifact
+        if: env.HEDI_DEPLOY == 'true'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+  deploy:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && vars.HEDI_AUTO_DEPLOY == 'true'))
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,159 @@
+[
+  {
+    "status": "Current",
+    "title": "DASOM++ Framework for Multimodal UX Analysis: Explainable AI-Based Clustering and User Experience Evaluation",
+    "sponsor": "National Research Foundation (NRF) of Korea",
+    "role": "Principal Investigator",
+    "period": "Sep. 2025 – Aug. 2028",
+    "id": "dasom-plus-plus",
+    "overview": "Develop a multimodal review-analysis framework that organizes UX patterns, supports interpretable clustering and informs product or service improvement.",
+    "related_publications": [
+      "dasom-ecra-2023",
+      "jrcs-ux-2023"
+    ],
+    "short_title": "DASOM++ · Multimodal UX",
+    "start": "2025-09",
+    "end": "2028-08",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [
+      {
+        "id": "ssci-3",
+        "source": "https://doi.org/10.1080/10447318.2026.2732427"
+      },
+      {
+        "id": "ssci-5",
+        "source": "https://doi.org/10.1080/00140139.2026.2715045"
+      },
+      {
+        "id": "ssci-1",
+        "source": "https://doi.org/10.1016/j.trf.2026.103873"
+      },
+      {
+        "id": "ssci-7",
+        "source": "https://www.nature.com/articles/s41598-026-41001-8"
+      },
+      {
+        "id": "conference-1",
+        "source": "https://journals.sagepub.com/doi/10.1177/10711813261485893"
+      }
+    ],
+    "grant_id": "RS-2025-23524664",
+    "announcement": "https://www.dongduk.ac.kr/www/contents/kor-news.do?id=90598&schBdcode=_kor_news01&schM=view",
+    "announcement_date": "2025-09-02",
+    "announcement_label": "University award announcement",
+    "objectives": [
+      {
+        "title": "Multimodal UX representation",
+        "text": "Model affective context and multiple aspects of user experience."
+      },
+      {
+        "title": "Cross-modal alignment",
+        "text": "Investigate cross-attention to align the semantics of textual and visual feedback."
+      },
+      {
+        "title": "Explainable clustering",
+        "text": "Investigate SHAP-based interpretation of learned affective structures and their UX implications."
+      },
+      {
+        "title": "Design insight",
+        "text": "Translate structured UX evidence into candidate improvements for products and services."
+      }
+    ]
+  },
+  {
+    "status": "Completed",
+    "title": "A Study on Reducing and Predicting User Motion Sickness to Enhance User Immersion and Safety in HMD-based Virtual Reality Environments",
+    "sponsor": "National Research Foundation (NRF) of Korea",
+    "role": "Co-PI",
+    "period": "Sep. 2023 – Feb. 2026",
+    "id": "vr-motion-sickness",
+    "short_title": "VR motion sickness",
+    "start": "2023-09",
+    "end": "2026-02",
+    "overview": "Investigate approaches for predicting and reducing motion sickness in immersive HMD-based virtual environments, with the aim of improving user safety and immersion.",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [],
+    "related_publications": [
+      "ssci-2",
+      "conference-4",
+      "vr-walking-driving-2020"
+    ]
+  },
+  {
+    "status": "Completed",
+    "title": "A Study of Evaluation Framework for Personalization of Driving Experience in Autonomous Vehicle based on Explainable AI and Meta-learning",
+    "sponsor": "National Research Foundation (NRF) of Korea",
+    "role": "Principal Investigator",
+    "period": "Jun. 2023 – Feb. 2025",
+    "id": "personalized-driving",
+    "short_title": "Personalized driving",
+    "start": "2023-06",
+    "end": "2025-02",
+    "overview": "Develop an evaluation framework for personalized autonomous driving experiences, drawing on explainable AI and meta-learning.",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [],
+    "related_publications": [
+      "ssci-1",
+      "ssci-10",
+      "ssci-6",
+      "ssci-9"
+    ]
+  },
+  {
+    "status": "Completed",
+    "title": "Development of an Evaluation Framework for Prediction of Affective Experience in Big Data using XAI",
+    "sponsor": "National Research Foundation (NRF) of Korea",
+    "role": "Principal Investigator",
+    "period": "Mar. 2020 – Feb. 2023",
+    "id": "affective-experience-xai",
+    "short_title": "Affective experience & XAI",
+    "start": "2020-03",
+    "end": "2023-02",
+    "overview": "Develop methods for predicting and interpreting affective experiences using large-scale human-generated data and explainable AI.",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [],
+    "related_publications": [
+      "dasom-ecra-2023",
+      "jrcs-ux-2023",
+      "ssci-42"
+    ]
+  },
+  {
+    "status": "Completed",
+    "title": "The development of evaluation tools and design thinking technologies for auditory experience of electric vehicles",
+    "sponsor": "Hyundai Motor Company",
+    "role": "Co-PI",
+    "period": "Apr. 2020 – Mar. 2021",
+    "id": "ev-auditory-experience",
+    "short_title": "EV auditory experience",
+    "start": "2020-04",
+    "end": "2021-03",
+    "overview": "Develop tools for evaluating auditory experiences and supporting design decisions for electric vehicles.",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [],
+    "related_publications": [
+      "ssci-36",
+      "ssci-41",
+      "scopus-6",
+      "engine-sound-algorithm-2023"
+    ]
+  },
+  {
+    "status": "Completed",
+    "title": "Development of Methodology for Emotion Classification using Big Data Analysis",
+    "sponsor": "Sungkyul University",
+    "role": "Principal Investigator",
+    "period": "Mar. 2020 – Feb. 2021",
+    "id": "emotion-classification",
+    "short_title": "Emotion classification",
+    "start": "2020-03",
+    "end": "2021-02",
+    "overview": "Explore data-driven methods for organizing and classifying emotional responses using large-scale data.",
+    "record_basis": "Legacy lab website; project periods and investigator roles retained pending grant-agreement confirmation.",
+    "funded_publications": [],
+    "related_publications": [
+      "dasom-ecra-2023",
+      "ssci-42"
+    ]
+  }
+]

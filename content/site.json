@@ -1,0 +1,316 @@
+{
+  "name": "HEDI Lab",
+  "full_name": "Human Experience & Data Intelligence Laboratory",
+  "affiliation": "HCI Science Major · Dongduk Women’s University",
+  "email": "wjkim@dongduk.ac.kr",
+  "address": "Humanities Building, Room 621, 60 Hwarang-ro 13-gil, Seongbuk-gu, Seoul 02748, Republic of Korea",
+  "legacy": "https://sites.google.com/view/hcdlab",
+  "research": [
+    {
+      "id": "human-ai-interaction",
+      "title": "Human–Robot Interaction & User-State Modeling",
+      "pillar": "IJHCI · 2026",
+      "source_id": "ssci-3",
+      "source_url": "https://doi.org/10.1080/10447318.2026.2732427",
+      "source_label": "Published article · DOI",
+      "visual_type": "Published data · graphical abstract",
+      "image": "assets/images/research/ga-ijhci.svg",
+      "alt": "Four selected self-report variance profiles and paired task-only versus task-plus-physiology LOSO correlations for all 11 labels from IJHCI Tables 3 and 6.",
+      "caption": "Original replot from the published article: Figures 4–5, Tables 3 and 6. Four variance profiles illustrate distinct measurement constraints; all 11 paired prediction values are shown. Segment widths are normalized for source rounding.",
+      "summary": "Investigate how the measurement properties of subjective labels constrain cross-subject multimodal user-state estimation in human–robot collaboration. The focus is on construct validity and the conditions under which physiological data can support reliable estimation.",
+      "question": "When is a human-state label a suitable prediction target for an intelligent collaborative system?",
+      "tags": [
+        "Human–robot collaboration",
+        "Multimodal user-state estimation",
+        "Generalizability theory"
+      ],
+      "projects": [
+        "dasom-plus-plus"
+      ],
+      "publications": [
+        "ssci-3",
+        "ssci-5",
+        "ssci-33",
+        "conference-16",
+        "conference-17"
+      ],
+      "key_findings": [
+        "MultiPhysio-HRC: 52 participants, 10 task conditions, 11 self-report variables; 816 label observations and 799 merged physiological-label observations.",
+        "Mental demand: 62.9% task variance; STAI: 41.0% person variance; valence: 41.4% error variance; performance: 46.7% person × task variance (Table 3).",
+        "Task-level variance ranged from 9.7% to 62.9%. The label-level Spearman rank association with LOSO prediction was .900 for physiology only and .982 for task + physiology; the task-only benchmark also had .900.",
+        "All 11 combined-model point estimates exceeded the task-only benchmark (mean Δρ = +.081; joint participant-cluster bootstrap interval [.039, .122]).",
+        "These are exploratory label-level associations in one dataset, not individual prediction accuracies or a mathematical upper bound."
+      ]
+    },
+    {
+      "id": "autonomous-driving",
+      "title": "Autonomous Driving & Human Factors",
+      "pillar": "TRF · 2027 issue",
+      "source_id": "ssci-1",
+      "source_url": "https://doi.org/10.1016/j.trf.2026.103873",
+      "source_label": "Published article · DOI",
+      "visual_type": "Published data · graphical abstract",
+      "image": "assets/images/research/ga-trf.svg",
+      "alt": "Mean self and desired AV driving-style ratings for eight dimensions, plus selected SEM paths showing discrepancy–risk beta .147, discrepancy–trust .025, risk–intention −.040 and trust–intention .227.",
+      "caption": "Original replot of Table 6 and selected standardized paths from Figure 5 / Table 8 in the final published article. For clarity, attitude and other paths/covariates are omitted from the simplified diagram.",
+      "summary": "Examine the gap between drivers’ self-reported driving styles and their desired automated-vehicle styles. Distinguish experiential discrepancy and perceived risk from functional appraisals and trust, using response surface analysis and structural modeling to inform safety-bounded personalization.",
+      "question": "How does self–desired AV driving-style discrepancy relate to perceived risk, trust and behavioral intention before AV experience?",
+      "tags": [
+        "Self–desired AV driving style",
+        "Person–technology fit",
+        "Response surface analysis",
+        "Structural equation modeling",
+        "Perceived risk and trust"
+      ],
+      "projects": [
+        "personalized-driving"
+      ],
+      "publications": [
+        "ssci-1",
+        "ssci-4",
+        "ssci-6",
+        "ssci-8",
+        "ssci-9",
+        "ssci-10",
+        "scopus-1",
+        "conference-10"
+      ],
+      "key_findings": [
+        "Survey of 600 Korean licensed drivers; self-reported and desired AV ratings on eight MDSI dimensions. The desired profile is not observed AV behavior.",
+        "Overall style discrepancy was associated with higher perceived risk (standardized β = .147, p < .001); risk was negatively associated with intention (β = −.040, p = .047).",
+        "Discrepancy–trust: β = .025, 90% CI [−.026, .075]; equivalence supported within ±.10, not an exact zero association. Trust was associated with usefulness (β = .528) and ease of use (β = .187).",
+        "Anxious discrepancy had the strongest risk association among three focal dimensions in the simultaneous absolute-discrepancy model (β = .210). Patient incongruence curvature a₄ = −.120 did not establish an exact-match optimum.",
+        "The risk-related indirect association was small and weakened in the latent-variable specification. Cross-sectional, pre-adoption self-report associations do not establish causation."
+      ]
+    },
+    {
+      "id": "user-experience",
+      "title": "Data-Driven User Experience",
+      "pillar": "JRCS · 2023",
+      "source_id": "jrcs-ux-2023",
+      "source_url": "https://doi.org/10.1016/j.jretconser.2022.103210",
+      "source_label": "Published article · DOI",
+      "visual_type": "Published data · graphical abstract",
+      "image": "assets/images/research/ga-jrcs.svg",
+      "alt": "10,482 wireless-earbud reviews, split into 6,748 positive and 3,734 negative reviews. Positive context has 21 UX types and negative context 17; largest reported clusters C10 452 reviews and C9 334 reviews.",
+      "caption": "Original replot of the review totals and context-specific SOM findings in published Figure 2 and Table 2. This is not a reconstructed SOM geometry. The paper’s original SOM image can be inspected via the article link.",
+      "summary": "Transform unstructured customer reviews into interpretable user-experience categories. Analyze how product experiences differ between positive and negative contexts to uncover user needs and support product and service design.",
+      "question": "How can large-scale customer feedback be translated into meaningful design insights?",
+      "tags": [
+        "Online reviews",
+        "UX categorization",
+        "Product and service design"
+      ],
+      "projects": [
+        "affective-experience-xai",
+        "ev-auditory-experience",
+        "vr-motion-sickness"
+      ],
+      "publications": [
+        "jrcs-ux-2023",
+        "ssci-42",
+        "ssci-34",
+        "ssci-2",
+        "conference-9",
+        "therblig-accessibility-2024",
+        "vr-walking-driving-2020"
+      ],
+      "key_findings": [
+        "10,913 Best Buy wireless-earbud reviews collected; 431 removed during preprocessing; 10,482 analyzed.",
+        "Positive context: ratings 4–5, 6,748 reviews (64.4%), 21 reported UX types. Negative context: ratings 1–3, 3,734 reviews (35.6%), 17 reported UX types.",
+        "TF–IDF and SOM (27 × 37 grid per context; 999 nodes) were used to organize experience patterns. Average quantization error reported: .227 positive and .188 negative.",
+        "Largest reported positive cluster C10 (452 reviews): sound, function, price, control. Largest reported negative cluster C9 (334): sound, function, button.",
+        "Connection-related examples (positive C5 and negative C8) illustrate the importance of stable connectivity in product UX. Results are product- and platform-specific."
+      ]
+    },
+    {
+      "id": "explainable-ai",
+      "title": "AI Safety & Trustworthy Machine Learning",
+      "pillar": "KBS · Accepted",
+      "visual_type": "Accepted study · preprint-reported data",
+      "image": "assets/images/research/ga-kbs.svg",
+      "alt": "Corpus-level pre-training recipe screen and confirmatory-panel score ranges: 18 conformant corpora from −.027 to .292, 15 violating corpora from .743 to .971, zero observed classification errors at .5 in this panel.",
+      "caption": "Original workflow based on SSRN Figure 1 and score ranges from Table 5; margin improvement from Section 5.3. KBS acceptance is author-confirmed; the supplied PDF is a preprint and journal DOI remains pending.",
+      "summary": "Investigate risks in model training data, with an emphasis on detecting hidden behavioral transfer during knowledge distillation. The featured study introduces a pre-training screen for consistency with a claimed generation recipe, without access to the teacher, a trained student or the target trait.",
+      "question": "Can distillation data be screened for hidden behavioral transfer before a student model is trained?",
+      "tags": [
+        "Subliminal learning",
+        "Knowledge distillation",
+        "Gradient direction consistency",
+        "Training data integrity",
+        "AI safety"
+      ],
+      "projects": [],
+      "publications": [
+        "kbs-subliminal-learning"
+      ],
+      "source_id": "kbs-subliminal-learning",
+      "source_url": "https://ssrn.com/abstract=7662075",
+      "source_label": "SSRN full preprint",
+      "key_findings": [
+        "Screen candidate distillation data against the claimed generation recipe before student training, without the teacher, a trained student or the target trait name; requires access to the claimed base model and prompts.",
+        "Detected 23 of 24 tested trait × model-family combinations at the reported default operating point (Section 5.2).",
+        "On a 15-corpus development subset, removal of benign directions widened the separation margin from .013 to .577 (Section 5.3).",
+        "Fixed-procedure confirmatory panel: 18 conformant corpora (range −.027 to .292), 15 violating corpora (.743 to .971); 0 false positives and 0 false negatives observed at .5 (Table 5). This is not a general error-rate estimate or independent external replication.",
+        "Benign recipe departures can be flagged and poisoned data can be missed. A positive result is not proof of poisoning; a negative result does not establish safety."
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "한국가스공사 빅데이터·인공지능 스타트업 경진대회 1등",
+      "text": "성결대 산업경영공학과 연구진 및 스타트업 GonCamp의 공동 참여 성과. 기존 홈페이지의 수상 소식에서 이전한 내용입니다.",
+      "date": "Legacy archive",
+      "category": "Award",
+      "date_label": "Date not recorded",
+      "kind": "award"
+    },
+    {
+      "title": "조지은 연구생, 2020 Asia Open Data Challenge 대상",
+      "text": "행정안전부 장관상 수상. 공공데이터를 활용한 사회혼란도 예측 모델 개발 성과.",
+      "date": "2020",
+      "category": "Award",
+      "kind": "award"
+    }
+  ],
+  "mission": "Understanding humans. Advancing intelligence.",
+  "framework": {
+    "image": "assets/images/research/framework-v05.svg",
+    "alt": "Conceptual map of four complementary research areas: human–robot interaction, autonomous driving, data-driven UX and AI safety.",
+    "caption": "Original research positioning diagram for HEDI Lab; not an empirical result or a universal study pipeline.",
+    "steps": [
+      {
+        "title": "Human–robot interaction",
+        "text": "Human-state measurement, multimodal estimation and collaboration."
+      },
+      {
+        "title": "Autonomous driving",
+        "text": "Driver–AV style congruence, perceived risk and acceptance."
+      },
+      {
+        "title": "Data-driven UX",
+        "text": "Customer feedback, experience categorization and design insight."
+      },
+      {
+        "title": "AI safety",
+        "text": "Subliminal learning, distillation data integrity and pre-training screening."
+      }
+    ]
+  },
+  "featured_publications": [
+    "ssci-3",
+    "ssci-1",
+    "jrcs-ux-2023",
+    "kbs-subliminal-learning"
+  ],
+  "phone": "+82-2-940-4766",
+  "contact_source": "https://hcis.dongduk.ac.kr/myboard/myboard2",
+  "funding_source": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2732427",
+  "research_news": [
+    {
+      "date": "2026-11-10",
+      "kind": "publication",
+      "category": "Publication",
+      "title": "Reviewing strategies to mitigate cybersickness in immersive VR",
+      "text": "An IJHCI systematic review and exploratory meta-analysis examines approaches to reducing cybersickness in head-mounted virtual reality.",
+      "publication": "ssci-2",
+      "source_url": "https://doi.org/10.1080/10447318.2026.2744845",
+      "source_label": "Article DOI",
+      "date_basis": "Online date retained from previously verified publisher listing (v0.8.1 record)."
+    },
+    {
+      "date": "2026-11-06",
+      "category": "Journal acceptance / 2027 issue",
+      "title": "Driving-style discrepancy, perceived risk and AV acceptance",
+      "text": "Rhiu and Kim examine self–desired AV driving-style discrepancy in 600 Korean drivers. The published article is assigned to volume 124 (2027), article 103873. The date here is acceptance, not the online publication date.",
+      "publication": "ssci-1",
+      "kind": "acceptance",
+      "source_label": "Version of record",
+      "source_url": "https://doi.org/10.1016/j.trf.2026.103873",
+      "date_basis": "Date of acceptance shown in version of record"
+    },
+    {
+      "date": "2026-09-17",
+      "category": "Publication",
+      "title": "Self-report label properties and multimodal state estimation",
+      "text": "An IJHCI article examines how measurement properties relate to cross-subject prediction in human–robot collaboration.",
+      "publication": "ssci-3",
+      "kind": "publication",
+      "source_label": "Published article",
+      "source_url": "https://doi.org/10.1080/10447318.2026.2732427",
+      "date_basis": "Online publication date"
+    },
+    {
+      "date": "2026-09-10",
+      "category": "Publication",
+      "title": "Trust and intention in partial driving automation",
+      "text": "A Traffic Injury Prevention article examines the role of trust in technology acceptance pathways.",
+      "publication": "ssci-4",
+      "kind": "publication",
+      "source_label": "Published article",
+      "source_url": "https://doi.org/10.1080/15389588.2026.2725194",
+      "date_basis": "Online publication date"
+    },
+    {
+      "date": "2026-08-11",
+      "category": "Publication",
+      "title": "Short-term adaptation in cobot-assisted disassembly",
+      "text": "An Ergonomics article examines repeated-task adaptation with multimodal physiological recordings.",
+      "publication": "ssci-5",
+      "kind": "publication",
+      "source_label": "Published article",
+      "source_url": "https://doi.org/10.1080/00140139.2026.2715045",
+      "date_basis": "Online publication date"
+    },
+    {
+      "date": "2026-03-17",
+      "category": "Publication",
+      "title": "Driving proficiency and traffic risk in Korean drivers",
+      "text": "A BMC Psychology article examines how personality and driving styles relate to perceived proficiency and risk.",
+      "publication": "ssci-6",
+      "kind": "publication",
+      "source_label": "Published article",
+      "source_url": "https://doi.org/10.1186/s40359-026-04343-6",
+      "date_basis": "Online publication date"
+    },
+    {
+      "date": "2026-02-25",
+      "category": "Publication",
+      "title": "Confidence-aware classification of real-world waste",
+      "text": "A Scientific Reports article evaluates deep residual and hybrid CNN approaches for waste classification.",
+      "publication": "ssci-7",
+      "kind": "publication",
+      "source_label": "Published article",
+      "source_url": "https://doi.org/10.1038/s41598-026-41001-8",
+      "date_basis": "Online publication date"
+    },
+    {
+      "date": "2025-09-02",
+      "kind": "funding",
+      "category": "Research funding",
+      "title": "DASOM++ selected for NRF mid-career research support",
+      "text": "Dongduk Women’s University announced the selection of the DASOM++ research program, focused on interpretable analysis of multimodal user feedback.",
+      "project": "dasom-plus-plus",
+      "source_url": "https://www.dongduk.ac.kr/www/contents/kor-news.do?id=90598&schBdcode=_kor_news01&schM=view",
+      "source_label": "University announcement",
+      "date_basis": "University news announcement date"
+    },
+    {
+      "date": "",
+      "category": "Journal acceptance",
+      "title": "Pre-training screening for subliminal learning accepted in Knowledge-Based Systems",
+      "text": "Kim and Choo introduce a gradient-direction consistency screen for distillation data. Acceptance confirmed by the authors; the SSRN preprint is available while final publication metadata is pending.",
+      "publication": "kbs-subliminal-learning",
+      "date_label": "Acceptance date not specified",
+      "kind": "acceptance",
+      "source_url": "https://ssrn.com/abstract=7662075",
+      "source_label": "SSRN preprint",
+      "date_basis": "Acceptance status confirmed by author; exact date and journal DOI not confirmed."
+    }
+  ],
+  "research_aliases": {
+    "affective-computing": "human-ai-interaction"
+  },
+  "content_as_of": "2026-11-27",
+  "project_announcement": "https://www.dongduk.ac.kr/www/contents/kor-news.do?id=90598&schBdcode=_kor_news01&schM=view"
+}
