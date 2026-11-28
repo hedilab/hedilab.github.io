@@ -15,19 +15,22 @@ u=urlparse(base)
 if u.scheme!='https' or not u.hostname or u.query or u.fragment or u.username or u.password:parser.error('Provide the exact deployed HTTPS base URL')
 PAGES=['index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html']
 class Page(HTMLParser):
- def __init__(self):super().__init__();self.refs=[];self.meta={};self.canonical=[];self.lang=None;self.h1=0
+ def __init__(self):super().__init__();self.refs=[];self.meta={};self.canonical=[];self.lang=None;self.h1=0;self.anchors=[];self.current=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='html':self.lang=a.get('lang')
   if tag=='h1':self.h1+=1
   if tag=='meta' and ('name' in a or 'property' in a):self.meta[a.get('name',a.get('property'))]=a.get('content')
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
+  if tag=='a':
+   self.anchors.append(a.get('href'))
+   if a.get('aria-current')=='page':self.current.append(a.get('href'))
   if tag in ('a','link') and a.get('href'):self.refs.append(a['href'])
   if tag in ('img','script') and a.get('src'):self.refs.append(a['src'])
 cache={}
 def fetch(url):
  if url not in cache:
-  with urlopen(Request(url,headers={'User-Agent':'HEDI-Lab-Pages-QA/0.9'}),timeout=20) as r:
+  with urlopen(Request(url,headers={'User-Agent':'HEDI-Lab-Pages-QA/1.0'}),timeout=20) as r:
    assert r.status==200 and r.geturl().startswith(base),(url,r.status,r.geturl())
    content=r.read();assert content,url
    mime=r.headers.get_content_type(); ext=Path(urlparse(url).path).suffix
@@ -38,6 +41,8 @@ def fetch(url):
 fetch(base)
 for f in PAGES:
  url=base+f; p=Page();p.feed(fetch(url).decode('utf-8'))
+ assert p.anchors.count('./')==3 and 'index.html' not in p.anchors,(f,'Home navigation must use ./')
+ assert p.current==['./' if f=='index.html' else f],(f,'active navigation')
  assert p.lang=='en' and p.h1==1 and p.meta.get('description'),f
  expected=base if f=='index.html' else url
  assert p.canonical==[expected] and p.meta['og:url']==expected,f

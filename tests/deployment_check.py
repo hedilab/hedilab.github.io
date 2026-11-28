@@ -8,11 +8,14 @@ import os, subprocess, sys, shutil
 ROOT=Path(__file__).resolve().parents[1]
 PAGES=('index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html')
 class Head(HTMLParser):
- def __init__(self): super().__init__(); self.meta={};self.canonical=[];self.lang=None
+ def __init__(self): super().__init__(); self.meta={};self.canonical=[];self.lang=None;self.anchors=[];self.current=[]
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='html':self.lang=a.get('lang')
   if tag=='meta' and ('name' in a or 'property' in a): self.meta[a.get('name',a.get('property'))]=a.get('content')
+  if tag=='a':
+   self.anchors.append(a.get('href'))
+   if a.get('aria-current')=='page':self.current.append(a.get('href'))
   if tag=='link' and a.get('rel')=='canonical':self.canonical.append(a['href'])
 with TemporaryDirectory() as tmp:
  root=Path(tmp)/'site'
@@ -25,6 +28,8 @@ with TemporaryDirectory() as tmp:
   docs=root/'docs'
   for fn in PAGES:
    h=Head();h.feed((docs/fn).read_text(encoding='utf-8'))
+   assert h.anchors.count('./')==3 and 'index.html' not in h.anchors,fn
+   assert h.current==['./' if fn=='index.html' else fn],fn
    assert h.lang=='en' and h.meta['description'],fn
    assert h.meta['robots']==('index,follow' if mode=='production' else 'noindex,nofollow'),fn
    if url:

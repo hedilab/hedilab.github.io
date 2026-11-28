@@ -36,7 +36,7 @@ jobs:
       - name: Configure Pages
         id: pages
         if: env.HEDI_DEPLOY == 'true'
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6.0.0
       - name: Build static website
         env:
           HEDI_SITE_URL: ${{ steps.pages.outputs.base_url }}
@@ -52,7 +52,7 @@ jobs:
         run: python tests/http_check.py
       - name: Upload Pages artifact
         if: env.HEDI_DEPLOY == 'true'
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5.0.0
         with:
           path: docs
   deploy:
@@ -69,4 +69,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5.0.1

@@ -1,6 +1,13 @@
-# HEDI Lab website v0.9.1 | 운영 매뉴얼
+# HEDI Lab website v1.0.0 | 운영 매뉴얼
 
-동덕여자대학교 HEDI Lab 영문 정적 웹사이트. 7페이지(Home, Research, Publications, People, Projects, News, Contact), 출판·발표 기록 98건, 연구과제 6건을 유지하며 Lecture는 제외한다. 시험 배포 준비 버전이다. 실제 조직 및 빈 저장소 `hedilab/hedilab.github.io`는 사용자 화면에서 생성 확인되었다. 커밋, Pages 활성화 및 원격 배포는 아직 필요하다.
+동덕여자대학교 HEDI Lab 영문 정적 웹사이트. 7페이지(Home, Research, Publications, People, Projects, News, Contact), 출판·발표 기록 98건, 연구과제 6건을 유지하며 Lecture는 제외한다. 공식 주소: https://hedilab.github.io/. v0.9.1의 정식 공개 환경은 사용자 실행 결과에서 HTTPS 요청 25건 통과, 메인 페이지의 Lighthouse SEO 100점(루트 주소)을 확인했다. v1.0.0은 아래 유지관리 개정을 반영한 릴리스 후보이며, 원격 배포 및 릴리스 태그 등록 후 확정한다.
+
+## v1.0.0 정식 운영용 개정
+
+- Home 메뉴, 상단 및 하단 로고 링크를 `./`로 통일한다. 루트 canonical과 sitemap은 유지하고 `index.html` 파일을 제거하지 않는다. 로컬 검토에는 HTTP 서버 사용을 권장한다(`python -m http.server 8000 --directory docs`, 브라우저 `http://localhost:8000/`).
+- Node.js 20 사용 경고를 줄이기 위해 공식 Pages Actions를 `configure-pages@v6.0.0`, `upload-pages-artifact@v5.0.0`, `deploy-pages@v5.0.1`로 변경한다. 실제 Actions 실행으로 호환성과 경고 해소 여부를 확인한다.
+- GitHub Actions 저장소 변수 `HEDI_AUTO_DEPLOY=true`, `HEDI_SITE_MODE=production`을 유지한다. `main` push 후 build/deploy 성공 및 `python tools/verify_live.py https://hedilab.github.io/ --mode production` 통과를 확인한 뒤 v1.0.0 태그와 Release를 생성한다.
+- 기존 콘텐츠 및 연구 시각 자료는 변경하지 않았다. 전체 외부 링크, 검색엔진 수록 여부 및 개별 논문의 색인 증명은 별도 관리 대상이다.
 
 ## v0.9.1 HEDI Lab 리브랜딩 및 시험 배포 준비
 

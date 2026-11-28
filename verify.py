@@ -24,6 +24,7 @@ for file in files:
  assert p.h1==1 and p.titles==1,(file,p.h1,p.titles)
  assert not p.alt_errors,(file,p.alt_errors)
  assert len(p.ids)==len(set(p.ids)),(file,'duplicate id',Counter(p.ids))
+ assert p.refs.count('./')==3 and not any(urlparse(h).path=='index.html' for h in p.refs),(file,'Home links must use the canonical directory URL')
  assert not any('lecture.html' in x or 'teaching.html' in x for x in p.refs),file
 n=0; external=set()
 for file,p in parsed.items():
@@ -34,6 +35,7 @@ for file,p in parsed.items():
    continue
   target=(file.parent/unquote(u.path)).resolve() if u.path else file
   assert target.is_relative_to(DOCS.resolve()),(file,href)
+  if target.is_dir():target=target/'index.html'
   assert target.is_file(),(file,href,'missing')
   if u.fragment and target.suffix=='.html':assert unquote(u.fragment) in parsed[target].ids,(file,href,'broken fragment')
   n+=1
