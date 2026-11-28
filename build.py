@@ -287,7 +287,7 @@ if researchers:
 else:
  body+=section('Members','Researchers',note('Please contact the lab director for information about current research members and opportunities.'))
 body+=section('Join / collaborate','Research opportunities',recruit_html)
-if graduating:body+=section('Member profiles','Graduating members',note('Expected degrees and dates follow the legacy member profiles; graduation has not been confirmed.')+'<div class="two-grid">'+''.join(person_card(p) for p in graduating)+'</div>')
+if graduating:body+=section('Member profiles','Graduating members','<div class="two-grid">'+''.join(person_card(p) for p in graduating)+'</div>')
 if former:body+=section('Alumni','Alumni',note('Education and research interests follow the legacy member profiles. Current career details are included only when confirmed.')+'<div class="two-grid">'+''.join(person_card(p) for p in former)+'</div>')
 page('people.html','People','Lab director, researchers and alumni.',body)
 body=pageintro('04 / Projects','Research projects','Research supported by academic and industry partners.')+section('Research portfolio','Project timeline',project_timeline())+section('Ongoing','Current projects',''.join(project(p) for p in projects if p['status']=='Current'))+section('Archive','Completed projects','<div class="two-grid portfolio-grid">'+''.join(project(p) for p in sorted(projects,key=lambda x:x.get('start',''),reverse=True) if p['status']=='Completed')+'</div>')+note('Project periods and roles follow the legacy lab record. Funding acknowledgments are distinguished from topic-related work. Research objectives describe aims rather than completed deliverables.')
