@@ -42,6 +42,24 @@ for file,p in parsed.items():
 p=json.loads((ROOT/'content/publications.json').read_text(encoding='utf-8'));assert set(x['id'] for x in p)==set(parsed[(DOCS/'publications.html').resolve()].papers)
 assert len(p)==len(set(x['id'] for x in p))
 assert len({x['doi'].lower() for x in p if x.get('doi')})==sum(bool(x.get('doi')) for x in p)
+
+# Publication display regression: preserve exact author text and existing stars,
+# emphasize the director only, and keep internal review notices out of public HTML.
+import re
+from html import unescape
+publication_html=(DOCS/'publications.html').read_text(encoding='utf-8')
+author_lines=dict(re.findall(r'<article class="paper" id="([^"]+)"[^>]*>.*?<p class="authors">(.*?)</p>',publication_html,re.S))
+assert set(author_lines)=={x['id'] for x in p},'Missing publication author lines'
+for x in p:
+ raw=author_lines[x['id']]; original=x['authors']
+ assert unescape(re.sub(r'</?strong>','',raw))==original,('Author order/text or correspondence marker changed',x['id'])
+ names=re.findall(r'<strong>([^<]+)</strong>',raw)
+ expected=[m.group(1) for m in re.finditer(r'(?:^|[,&])\s*(Kim,\s*(?:W\.(?:\s*J\.)?|Wonjoon|Woonjoon)|(?:Wonjoon|Woonjoon)\s+Kim|김원준)(?=\s*(?:\*|,|&|\.?\s*$))',original,re.I)]
+ assert [unescape(n) for n in names]==expected,('Director-only emphasis failed',x['id'])
+assert 'class="item-note"' not in publication_html,'Internal review notice leaked into Publications'
+assert 'First-listed author is bold' not in publication_html
+assert 'Bold indicates Wonjoon Kim; * denotes corresponding authors (where recorded).' in publication_html
+print(f'PASS: director-only author emphasis, original author text and correspondence markers preserved for {len(p)} records; internal review notices removed.')
 assert not ({x.name for x in (DOCS/'assets/images/research').iterdir()} & {'framework-overview.webp','human-ai-interaction.webp','multimodal-state-estimation.webp'}), 'Old synthetic result illustrations should not be deployed'
 working=json.loads((ROOT/'content/working_papers.json').read_text(encoding='utf-8'));assert all(x.get('public') is True for x in working),'Nonpublic working papers cannot be stored in this repository'
 print(f'PASS: {len(files)} HTML pages, {len(p)} publication records, {n} local references, one h1 per page, unique IDs, alt text, no legacy Lecture links, no duplicate DOI.')
