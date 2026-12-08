@@ -126,11 +126,11 @@
     {
       "id": "explainable-ai",
       "title": "AI Safety & Trustworthy Machine Learning",
-      "pillar": "KBS · Accepted",
-      "visual_type": "Accepted study · preprint-reported data",
+      "pillar": "KBS · 2026",
+      "visual_type": "Preprint-reported data · graphical abstract",
       "image": "assets/images/research/ga-kbs.svg",
       "alt": "Corpus-level pre-training recipe screen and confirmatory-panel score ranges: 18 conformant corpora from −.027 to .292, 15 violating corpora from .743 to .971, zero observed classification errors at .5 in this panel.",
-      "caption": "Original workflow based on SSRN Figure 1 and score ranges from Table 5; margin improvement from Section 5.3. KBS acceptance is author-confirmed; the supplied PDF is a preprint and journal DOI remains pending.",
+      "caption": "Graphical summary based on the SSRN preprint: workflow (Figure 1), margin improvement (Section 5.3), and observed validation ranges (Table 5).",
       "summary": "Investigate risks in model training data, with an emphasis on detecting hidden behavioral transfer during knowledge distillation. The featured study introduces a pre-training screen for consistency with a claimed generation recipe, without access to the teacher, a trained student or the target trait.",
       "question": "Can distillation data be screened for hidden behavioral transfer before a student model is trained?",
       "tags": [
@@ -146,7 +146,7 @@
       ],
       "source_id": "kbs-subliminal-learning",
       "source_url": "https://ssrn.com/abstract=7662075",
-      "source_label": "SSRN full preprint",
+      "source_label": "SSRN preprint (figure data)",
       "key_findings": [
         "Screen candidate distillation data against the claimed generation recipe before student training, without the teacher, a trained student or the target trait name; requires access to the claimed base model and prompts.",
         "Detected 23 of 24 tested trait × model-family combinations at the reported default operating point (Section 5.2).",
@@ -296,16 +296,15 @@
       "date_basis": "University news announcement date"
     },
     {
-      "date": "",
-      "category": "Journal acceptance",
-      "title": "Pre-training screening for subliminal learning accepted in Knowledge-Based Systems",
-      "text": "Kim and Choo introduce a gradient-direction consistency screen for distillation data. Acceptance confirmed by the authors; the SSRN preprint is available while final publication metadata is pending.",
+      "date": "2026-12-05",
+      "category": "Journal publication",
+      "title": "Pre-training screening for subliminal learning published in Knowledge-Based Systems",
+      "text": "Kim and Choo introduce a gradient-direction consistency screen for distillation data before student model training, without access to the teacher or the target trait.",
       "publication": "kbs-subliminal-learning",
-      "date_label": "Acceptance date not specified",
-      "kind": "acceptance",
-      "source_url": "https://ssrn.com/abstract=7662075",
-      "source_label": "SSRN preprint",
-      "date_basis": "Acceptance status confirmed by author; exact date and journal DOI not confirmed."
+      "kind": "publication",
+      "source_url": "https://doi.org/10.1016/j.knosys.2026.117437",
+      "source_label": "Published article · DOI",
+      "date_basis": "Publication date reported by Scilit: https://www.scilit.com/publications/59930ad66f5e1796a24d61ccd3d9fd1e"
     }
   ],
   "research_aliases": {

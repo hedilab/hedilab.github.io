@@ -1564,18 +1564,18 @@
   },
   {
     "id": "kbs-subliminal-learning",
-    "year": null,
-    "category": "Accepted journal articles",
+    "year": 2026,
+    "category": "SCIE/SSCI/AHCI",
     "authors": "Kim, W., & Choo, S.*",
-    "title": "Screening Distillation Data for Subliminal Learning Before Training: A Gradient Direction Consistency Test Without the Teacher",
+    "title": "Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher",
     "venue": "Knowledge-Based Systems",
-    "publication_status": "Accepted for Publication",
+    "publication_status": "Published online",
     "preprint_url": "https://ssrn.com/abstract=7662075",
     "preprint_doi": "10.2139/ssrn.7662075",
     "preprint_year": 2026,
-    "source_url": "https://ssrn.com/abstract=7662075",
-    "verification": "Bibliographic identity verified against supplied SSRN full preprint; KBS acceptance author-confirmed; journal metadata pending",
-    "review": "Supplied full SSRN preprint (55 PDF pages), not the journal version of record or verified final accepted manuscript. Acceptance user-confirmed; publisher DOI and publication year pending. Corresponding author Sanghyun Choo in SSRN PDF.",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0950705126021635",
+    "verification": "Bibliographic identity verified against supplied SSRN preprint and Scilit journal record",
+    "review": "The Scilit record reports 5 December 2026 and DOI 10.1016/j.knosys.2026.117437. Publisher link supplied by the author. Volume, issue assignment and final article number have not been independently verified. Corresponding author marker retained from the SSRN preprint. Graphical summary and findings are based on the preprint; the final published text has not been compared.",
     "keywords": [
       "subliminal learning",
       "data poisoning",
@@ -1587,10 +1587,10 @@
     "figure": {
       "image": "assets/images/research/ga-kbs.svg",
       "alt": "Corpus-level pre-training recipe screen and confirmatory-panel score ranges: 18 conformant corpora from −.027 to .292, 15 violating corpora from .743 to .971, zero observed classification errors at .5 in this panel.",
-      "caption": "Original workflow based on SSRN Figure 1 and score ranges from Table 5; margin improvement from Section 5.3. KBS acceptance is author-confirmed; the supplied PDF is a preprint and journal DOI remains pending.",
+      "caption": "Graphical summary based on the SSRN preprint: workflow (Figure 1), margin improvement (Section 5.3), and observed validation ranges (Table 5).",
       "source_url": "https://ssrn.com/abstract=7662075",
-      "source_label": "SSRN full preprint",
-      "visual_type": "Accepted study · preprint-reported data",
+      "source_label": "SSRN preprint (figure data)",
+      "visual_type": "Preprint-reported data · graphical abstract",
       "key_findings": [
         "Screen candidate distillation data against the claimed generation recipe before student training, without the teacher, a trained student or the target trait name; requires access to the claimed base model and prompts.",
         "Detected 23 of 24 tested trait × model-family combinations at the reported default operating point (Section 5.2).",
@@ -1599,10 +1599,13 @@
         "Benign recipe departures can be flagged and poisoned data can be missed. A positive result is not proof of poisoning; a negative result does not establish safety."
       ]
     },
-    "bibtex": "@article{kim-choo-subliminal-learning,\n  author = {Kim, Wonjoon and Choo, Sanghyun},\n  title = {Screening Distillation Data for Subliminal Learning Before Training: A Gradient Direction Consistency Test Without the Teacher},\n  journal = {Knowledge-Based Systems},\n  note = {Accepted for publication (author-confirmed); publisher bibliographic details pending. SSRN preprint posted 2026-10-23},\n  url = {https://ssrn.com/abstract=7662075}\n}",
+    "bibtex": "@article{kim-choo-subliminal-learning,\n  author = {Kim, Wonjoon and Choo, Sanghyun},\n  title = {Screening distillation data for subliminal learning before training: A gradient direction consistency test without the teacher},\n  journal = {Knowledge-Based Systems},\n  year = {2026},\n  doi = {10.1016/j.knosys.2026.117437},\n  url = {https://doi.org/10.1016/j.knosys.2026.117437},\n  note = {Published online 5 December 2026}\n}",
     "journal_id": "kbs",
     "legacy_category": "Accepted journal articles",
-    "pre_index_review_category": "Accepted journal articles"
+    "pre_index_review_category": "Accepted journal articles",
+    "doi": "10.1016/j.knosys.2026.117437",
+    "online_date": "2026-12-05",
+    "doi_source": "Scilit journal record: https://www.scilit.com/publications/59930ad66f5e1796a24d61ccd3d9fd1e"
   },
   {
     "id": "dasom-ecra-2023",

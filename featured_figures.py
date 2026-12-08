@@ -161,7 +161,7 @@ def jrcs():
     save('ga-jrcs.svg','Positive and negative experience maps','10,482 reviews divided into 6,748 positive and 3,734 negative reviews; 21 and 17 reported UX types; largest clusters C10 with 452 and C9 with 334 reviews. Original replot of published totals; no simulated SOM.',b)
 
 def kbs():
-    b=header('04  /  KBS · ACCEPTED','Screen distillation data before training','Detect inconsistency with a claimed generation recipe, without the teacher',PURPLE)
+    b=header('04  /  KBS · 2026','Screen distillation data before training','Detect inconsistency with a claimed generation recipe, without the teacher',PURPLE)
     b+=panel(42,176,515,398,'A  /  CORPUS-LEVEL SCREEN',PURPLE,WHITE)
     for i,(a,sub) in enumerate([('Candidate + null corpus','Use claimed base model and prompts'),('Zero-probe gradients','Reader model; no student training'),('Remove benign directions','Compare split-half gradient directions'),('Recipe-consistency decision','Flag for further investigation')]):
         y=217+i*80;b+=rect(63,y,473,60,MINT if i==3 else WASH,LINE,8)+circle(89,y+30,14,PURPLE,PURPLE,0)+text(89,y+36,i+1,16,WHITE,700,'middle')+text(113,y+25,a,22,INK,700)+text(113,y+47,sub,17,MUT)
@@ -177,7 +177,7 @@ def kbs():
         b+=text(596,y-17,label,19,INK,700)+ln(conv(low),y,conv(high),y,col,7)+circle(conv(low),y,5,col,col,1)+circle(conv(high),y,5,col,col,1)+text(conv(low),y+25,f'{low:.3f}',15,MUT,600,'middle')+text(conv(high),y+25,f'{high:.3f}',15,MUT,600,'middle')
     b+=text(865,508,'Projected consistency score · observed range',16,MUT,600,'middle')+text(596,548,'0 observed errors on this panel; not a general error-rate estimate.',17,INK,700)
     b+=banner(585,'BOUNDARY OF EVIDENCE','23/24 trait × model cases detected; benign deviations can flag and poison can be missed.',AMBER,'#fff4e7')
-    b+=footer('Kim & Choo · Knowledge-Based Systems (author-confirmed acceptance) · SSRN 7662075','Original workflow from Fig. 1; aggregate margin (Sec. 5.3) and validation ranges (Table 5).')
+    b+=footer('Kim & Choo · Knowledge-Based Systems · DOI: 10.1016/j.knosys.2026.117437','Preprint-based workflow (Fig. 1), margin (Sec. 5.3) and validation ranges (Table 5).')
     save('ga-kbs.svg','Pre-training recipe-consistency screen','Four-step pre-training corpus-level method. Confirmatory panel 18 conformant corpora with observed score range -0.027 to 0.292 and 15 violating corpora 0.743 to 0.971, no observed errors at threshold .5. Results are from SSRN preprint; no universal safety guarantee.',b)
 
 if __name__=='__main__':

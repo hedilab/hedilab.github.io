@@ -75,10 +75,18 @@ assert all(r['source_id'] in r['publications'] for r in research if r.get('sourc
 print('PASS: four distinct research areas, unique featured IDs and non-overlapping area publication lists.')
 
 kbs=next(x for x in p if x['id']=='kbs-subliminal-learning')
-assert kbs['category']=='Accepted journal articles' and kbs['publication_status']=='Accepted for Publication'
-assert not kbs.get('doi') and kbs['preprint_doi']=='10.2139/ssrn.7662075' and kbs['year'] is None
+assert kbs['category']=='SCIE/SSCI/AHCI' and kbs.get('publication_status')!='Accepted for Publication'
+assert kbs['doi']=='10.1016/j.knosys.2026.117437' and kbs['preprint_doi']=='10.2139/ssrn.7662075' and isinstance(kbs['year'],int)
+assert kbs['online_date']=='2026-12-05' and kbs['doi'] in kbs['bibtex']
+assert kbs['preprint_doi'] not in kbs['bibtex']
+kbs_news=[n for n in site['research_news'] if n.get('publication')==kbs['id']]
+assert len(kbs_news)==1 and kbs_news[0]['kind']=='publication' and kbs_news[0]['date']==kbs['online_date']
+assert 'https://doi.org/'+kbs['doi'] in kbs_news[0]['source_url']
+for fn in ('index.html','research.html','publications.html','news.html'):
+ assert 'KBS · Accepted' not in (DOCS/fn).read_text(encoding='utf-8'),fn
+assert 'KBS · ACCEPTED' not in (DOCS/'assets/images/research/ga-kbs.svg').read_text(encoding='utf-8')
 assert not any(r.get('pending_feature') for r in research)
-print('PASS: KBS accepted-paper record, separate SSRN preprint DOI, no invented publication year or publisher DOI.')
+print('PASS: KBS published-paper record, publisher DOI distinct from SSRN preprint, publication news and graphical abstract label.')
 
 # v0.7 graphical abstract assignments and public-candidate scope.
 expected={'ssci-3':'ga-ijhci.svg','ssci-1':'ga-trf.svg','jrcs-ux-2023':'ga-jrcs.svg','kbs-subliminal-learning':'ga-kbs.svg'}
@@ -132,7 +140,9 @@ for tags,expected in [(['AHCI','Scopus'],'SCIE/SSCI/AHCI'),(['SCIE','SSCI','KCI'
 
 assert 'KCI' not in classify(pubs['sdg-youth-2021'],reg)['year_supported']
 assert classify(pubs['ssci-1'],reg)['coverage']=='future-issue'
-assert classify(pubs['kbs-subliminal-learning'],reg)['coverage']=='accepted-or-undated'
+assert classify(pubs['kbs-subliminal-learning'],reg)['group']==GROUPS[0]
+assert classify(pubs['kbs-subliminal-learning'],reg)['current']==['SCIE','Scopus']
+assert classify(pubs['kbs-subliminal-learning'],reg)['coverage']!='accepted-or-undated'
 assert classify(pubs['ssci-35'],reg)['group']=='Editorials'
 class IndexPage(HTMLParser):
  def __init__(self):super().__init__();self.data={}
@@ -143,4 +153,4 @@ ip=IndexPage();ip.feed((DOCS/'publications.html').read_text(encoding='utf-8'));a
 for id,a in ip.data.items():
  ix=classify(pubs[id],reg);research=ix['group'] in GROUPS
  assert a['data-category']==ix['group'] and a['data-indexes']==('|'.join(ix['current']) if research else '') and a['data-coverage']==(ix['coverage'] if research else 'not-applicable'),id
-print(f'PASS: {len(js)} journal records and ISSN checksums; registry/category/HTML index and coverage consistency; KBS/editorial exclusions; IEMS, HCIS and TRF edge cases.')
+print(f'PASS: {len(js)} journal records and ISSN checksums; registry/category/HTML index and coverage consistency; KBS published classification and editorial exclusion; IEMS, HCIS and TRF edge cases.')
