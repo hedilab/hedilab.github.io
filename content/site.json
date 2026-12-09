@@ -208,6 +208,17 @@
   "funding_source": "https://www.tandfonline.com/doi/full/10.1080/10447318.2026.2732427",
   "research_news": [
     {
+      "date": "2025-06-13",
+      "kind": "award",
+      "category": "Award",
+      "title": "Best Poster Award at the 2025 ESK Spring Conference",
+      "text": "HCI Science students Seo-yoon Kim (김서윤) and Yeon-jin Kim (김연진), supervised by Prof. Wonjoon Kim, received the highest award in the poster competition at the 2025 Spring Conference of the Ergonomics Society of Korea (ESK). Their research investigated social media fatigue among Generation Z users, focusing on information overload, and proposed interface improvements to enhance user experience.",
+      "publication": "conference-5",
+      "source_url": "https://edu.chosun.com/m/edu_article.html?contid=2025061380113",
+      "source_label": "Media coverage · Chosun Edu",
+      "date_basis": "Chosun Edu news publication date, 13 June 2025; conference proceedings were published in May 2025. The actual award ceremony date has not been confirmed."
+    },
+    {
       "date": "2026-11-10",
       "kind": "publication",
       "category": "Publication",
