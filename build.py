@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 from datetime import date
 from xml.etree import ElementTree as ET
 from journal_index import CATEGORIES, GROUPS, INDEX_ORDER, classify, registry
+from photo_gallery import load_events, photo_archive
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'docs'
 OUT.mkdir(exist_ok=True)
@@ -45,7 +46,8 @@ def tags(items): return '<div class="tags">'+''.join(f'<span>{e(x)}</span>' for 
 def section(k,title,body,extra=''): return f'<section class="section {extra}"><div class="section-heading"><p class="eyebrow">{e(k)}</p><h2>{e(title)}</h2></div>{body}</section>'
 def pageintro(k,title,desc): return f'<section class="page-intro"><p class="eyebrow">{e(k)}</p><h1>{e(title)}</h1><p class="lead">{e(desc)}</p></section>'
 def note(t): return f'<p class="note">{e(t)}</p>'
-nav=[('index.html','Home'),('research.html','Research'),('publications.html','Publications'),('people.html','People'),('projects.html','Projects'),('news.html','News'),('contact.html','Contact')]
+photo_events=load_events()
+nav=[('index.html','Home'),('research.html','Research'),('publications.html','Publications'),('people.html','People'),('projects.html','Projects'),('news.html','News'),('photo.html','Photo'),('contact.html','Contact')]
 def page(fname,title,desc,body):
  n=''.join(f'<a href="{"./" if f=="index.html" else f}"'+(' aria-current="page"' if f==fname else '')+f'>{t}</a>' for f,t in nav)
  robots_meta='index,follow' if site_mode=='production' else 'noindex,nofollow'
@@ -303,8 +305,10 @@ for yr in sorted({n['date'][:4] for n in news_dated},reverse=True):
  body+=section('News archive',yr,recent_news([n for n in news_dated if n['date'].startswith(yr)]))
 body+=section('Legacy archive','Awards & achievements',recent_news(s['news'],archive=True))
 page('news.html','News','HEDI Lab research highlights and legacy news.',body)
+body=pageintro('06 / Photo','Photo gallery','Conferences, awards and moments from life at HEDI Lab.')+photo_archive(photo_events)
+page('photo.html','Photo','Photographs from conferences, awards and lab activities at HEDI Lab.',body)
 map_url='https://www.google.com/maps/search/?api=1&query=Dongduk+Women%27s+University+60+Hwarang-ro+13-gil+Seoul'
-body=pageintro('06 / Contact','Contact & collaboration','For research opportunities, academic collaboration or questions about our work, please contact the lab director.')+section('Contact details','Visit HEDI Lab',f'''<div class="two-grid"><article class="project-card"><h3>Human Experience & Data Intelligence Laboratory</h3><p>{e(s['affiliation'])}</p><p>{e(s['address'])}</p><p>Email: {link('mailto:'+s['email'],s['email'],'text-link')}</p><p>Telephone: {link('tel:'+s['phone'],s['phone'])}</p><p class="small">{link(s['contact_source'],'University faculty directory ↗')}</p><a class="btn outline" href="{e(map_url)}">Open map ↗</a></article><article class="project-card"><h3>Join the lab</h3><p>Prospective applicants with interests in human factors, learning algorithms and programming are welcome to contact the director. Please introduce your research interests and background.</p><a class="btn outline" href="mailto:{e(s['email'])}">Contact the director ↗</a></article></div>''')
+body=pageintro('07 / Contact','Contact & collaboration','For research opportunities, academic collaboration or questions about our work, please contact the lab director.')+section('Contact details','Visit HEDI Lab',f'''<div class="two-grid"><article class="project-card"><h3>Human Experience & Data Intelligence Laboratory</h3><p>{e(s['affiliation'])}</p><p>{e(s['address'])}</p><p>Email: {link('mailto:'+s['email'],s['email'],'text-link')}</p><p>Telephone: {link('tel:'+s['phone'],s['phone'])}</p><p class="small">{link(s['contact_source'],'University faculty directory ↗')}</p><a class="btn outline" href="{e(map_url)}">Open map ↗</a></article><article class="project-card"><h3>Join the lab</h3><p>Prospective applicants with interests in human factors, learning algorithms and programming are welcome to contact the director. Please introduce your research interests and background.</p><a class="btn outline" href="mailto:{e(s['email'])}">Contact the director ↗</a></article></div>''')
 page('contact.html','Contact','Contact the Human Experience & Data Intelligence Laboratory.',body)
 (OUT/'teaching.html').unlink(missing_ok=True)
 (OUT/'lecture.html').unlink(missing_ok=True)

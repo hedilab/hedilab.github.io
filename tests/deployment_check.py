@@ -6,7 +6,7 @@ from html.parser import HTMLParser
 from xml.etree import ElementTree as ET
 import os, subprocess, sys, shutil
 ROOT=Path(__file__).resolve().parents[1]
-PAGES=('index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html')
+PAGES=('index.html','research.html','publications.html','people.html','projects.html','news.html','photo.html','contact.html')
 class Head(HTMLParser):
  def __init__(self): super().__init__(); self.meta={};self.canonical=[];self.lang=None;self.anchors=[];self.current=[]
  def handle_starttag(self,tag,attrs):
@@ -29,6 +29,7 @@ with TemporaryDirectory() as tmp:
   for fn in PAGES:
    h=Head();h.feed((docs/fn).read_text(encoding='utf-8'))
    assert h.anchors.count('./')==3 and 'index.html' not in h.anchors,fn
+   assert 'photo.html' in h.anchors,fn
    assert h.current==['./' if fn=='index.html' else fn],fn
    assert h.lang=='en' and h.meta['description'],fn
    assert h.meta['robots']==('index,follow' if mode=='production' else 'noindex,nofollow'),fn
@@ -48,7 +49,7 @@ with TemporaryDirectory() as tmp:
    assert 'Sitemap: '+url.rstrip('/')+'/sitemap.xml' in robots
   else: assert not sitemap.exists() and 'Sitemap:' not in robots
   subprocess.run([sys.executable,'verify.py'],cwd=root,env=env,check=True,capture_output=True)
-  print(f'PASS {mode} {url or "(no site URL)"}: 7 pages; robots, metadata, sitemap and internal references')
+  print(f'PASS {mode} {url or "(no site URL)"}: 8 pages; robots, metadata, sitemap and internal references')
  build('preview','')
  build('production','https://example.invalid')
  build('preview','https://example.invalid') # removes stale production sitemap

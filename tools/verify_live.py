@@ -13,7 +13,7 @@ parser=ArgumentParser(description=__doc__);parser.add_argument('url');parser.add
 base=args.url.rstrip('/')+'/'
 u=urlparse(base)
 if u.scheme!='https' or not u.hostname or u.query or u.fragment or u.username or u.password:parser.error('Provide the exact deployed HTTPS base URL')
-PAGES=['index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html']
+PAGES=['index.html','research.html','publications.html','people.html','projects.html','news.html','photo.html','contact.html']
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.refs=[];self.meta={};self.canonical=[];self.lang=None;self.h1=0;self.anchors=[];self.current=[]
  def handle_starttag(self,tag,attrs):
@@ -34,7 +34,7 @@ def fetch(url):
    assert r.status==200 and r.geturl().startswith(base),(url,r.status,r.geturl())
    content=r.read();assert content,url
    mime=r.headers.get_content_type(); ext=Path(urlparse(url).path).suffix
-   expected={'.html':{'text/html'},'.css':{'text/css'},'.js':{'text/javascript','application/javascript'},'.svg':{'image/svg+xml'},'.png':{'image/png'},'.jpg':{'image/jpeg'}}.get(ext)
+   expected={'.html':{'text/html'},'.css':{'text/css'},'.js':{'text/javascript','application/javascript'},'.svg':{'image/svg+xml'},'.png':{'image/png'},'.jpg':{'image/jpeg'},'.jpeg':{'image/jpeg'},'.webp':{'image/webp'}}.get(ext)
    if expected:assert mime in expected,(url,mime)
    cache[url]=content
  return cache[url]
@@ -42,6 +42,7 @@ fetch(base)
 for f in PAGES:
  url=base+f; p=Page();p.feed(fetch(url).decode('utf-8'))
  assert p.anchors.count('./')==3 and 'index.html' not in p.anchors,(f,'Home navigation must use ./')
+ assert 'photo.html' in p.anchors,(f,'Photo navigation')
  assert p.current==['./' if f=='index.html' else f],(f,'active navigation')
  assert p.lang=='en' and p.h1==1 and p.meta.get('description'),f
  expected=base if f=='index.html' else url

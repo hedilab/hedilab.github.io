@@ -37,7 +37,7 @@ with TemporaryDirectory() as tmp:
     with opener.open(url,timeout=8) as r:
      assert r.status==200 and r.read(),url
      ext=Path(urlparse(url).path).suffix
-     expected={'.html':'text/html','.js':None,'.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.txt':'text/plain'}.get(ext)
+     expected={'.html':'text/html','.js':None,'.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.txt':'text/plain'}.get(ext)
      if expected:assert r.headers.get_content_type()==expected,(url,r.headers.get_content_type(),expected)
    get(base); get(base+'robots.txt')
    for f in sorted(DOCS.glob('*.html')):
@@ -47,5 +47,5 @@ with TemporaryDirectory() as tmp:
      if parsed.scheme or parsed.netloc:continue
      absurl=urljoin(u,h).split('#',1)[0];assert absurl.startswith(base),(h,absurl)
      get(absurl)
-   print(f'PASS actual local HTTP GET: {prefix} — {len(seen)} distinct page/asset requests, including relative paths and MIME types')
+   print(f'PASS actual local HTTP GET: {prefix} - {len(seen)} distinct page/asset requests, including relative paths and MIME types')
  finally: server.shutdown();server.server_close()

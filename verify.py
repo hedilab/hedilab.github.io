@@ -17,13 +17,14 @@ class Page(HTMLParser):
   if tag in ('a','link') and a.get('href'):self.refs.append(a['href'])
   if tag in ('script','img') and a.get('src'):self.refs.append(a['src'])
   if tag=='article' and 'data-paper' in a and a.get('id'):self.papers.append(a['id'])
-files=sorted(DOCS.glob('*.html'));assert {x.name for x in files}=={'index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html'}
+files=sorted(DOCS.glob('*.html'));assert {x.name for x in files}=={'index.html','research.html','publications.html','people.html','projects.html','news.html','photo.html','contact.html'}
 parsed={}
 for file in files:
  p=Page();p.feed(file.read_text(encoding='utf-8'));parsed[file.resolve()]=p
  assert p.h1==1 and p.titles==1,(file,p.h1,p.titles)
  assert not p.alt_errors,(file,p.alt_errors)
  assert len(p.ids)==len(set(p.ids)),(file,'duplicate id',Counter(p.ids))
+ assert 'photo.html' in p.refs,(file,'Photo navigation missing')
  assert p.refs.count('./')==3 and not any(urlparse(h).path=='index.html' for h in p.refs),(file,'Home links must use the canonical directory URL')
  assert not any('lecture.html' in x or 'teaching.html' in x for x in p.refs),file
 n=0; external=set()
@@ -39,6 +40,10 @@ for file,p in parsed.items():
   assert target.is_file(),(file,href,'missing')
   if u.fragment and target.suffix=='.html':assert unquote(u.fragment) in parsed[target].ids,(file,href,'broken fragment')
   n+=1
+from photo_gallery import load_events, photo_archive
+photo_events=load_events()
+assert photo_archive(photo_events) in (DOCS/'photo.html').read_text(encoding='utf-8'),'Photo archive is stale; run build.py'
+print(f'PASS: Photo archive, {len(photo_events)} events, {sum(len(event["photos"]) for event in photo_events)} registered photos.')
 p=json.loads((ROOT/'content/publications.json').read_text(encoding='utf-8'));assert set(x['id'] for x in p)==set(parsed[(DOCS/'publications.html').resolve()].papers)
 assert len(p)==len(set(x['id'] for x in p))
 assert len({x['doi'].lower() for x in p if x.get('doi')})==sum(bool(x.get('doi')) for x in p)

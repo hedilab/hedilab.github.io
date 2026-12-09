@@ -48,6 +48,8 @@ jobs:
         run: python tests/public_payload_check.py
       - name: Verify content update workflow
         run: python tests/content_update_check.py
+      - name: Verify Photo archive update workflow
+        run: python tests/photo_check.py
       - name: Verify local HTTP paths
         run: python tests/http_check.py
       - name: Upload Pages artifact

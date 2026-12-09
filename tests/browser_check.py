@@ -30,7 +30,7 @@ with sync_playwright() as pw:
    dims=page.evaluate('''() => ({scroll: document.documentElement.scrollWidth, bad: Array.from(document.images).filter(i=>!i.naturalWidth).length})''')
    assert dims['scroll']<=width+1 and dims['bad']==0 and not errors,(f,width,dims,errors)
    result['results'].append({'page':f.name,'width':width,**dims,'js_errors':len(errors)})
-   if args.screenshots and width in [1440,390] and f.name in ['index.html','research.html','publications.html','people.html','projects.html','news.html','contact.html']:
+   if args.screenshots and width in [1440,390] and f.name in ['index.html','research.html','publications.html','people.html','projects.html','news.html','photo.html','contact.html']:
     args.screenshots.mkdir(parents=True,exist_ok=True)
     stem={'index':'home'}.get(f.stem,f.stem)
     page.screenshot(path=str(args.screenshots/f'HEDI_Lab_v0.9.1_{stem}_{width}.png'),full_page=True,animations='disabled')

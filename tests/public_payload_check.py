@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Preflight for public deployment. Not a substitute for human consent/license review."""
 from pathlib import Path
-import json,re
+import json,re,sys
 ROOT=Path(__file__).resolve().parents[1]; DOCS=ROOT/'docs'
 allowed={'.html','.css','.js','.svg','.png','.jpg','.jpeg','.webp','.ico','.txt','.xml','.woff2'}
 for p in DOCS.rglob('*'):
@@ -24,5 +24,8 @@ registered={x.get('image') for x in [people['director'],*people['researchers'],*
 for subdir in ('people','alumni'):
  for p in (DOCS/'assets/images'/subdir).rglob('*'):
   if p.is_file() and p.name!='.gitkeep':assert p.relative_to(DOCS).as_posix() in registered,('Unregistered portrait',p)
+sys.path.insert(0,str(ROOT))
+from photo_gallery import load_events
+photo_events=load_events()
 assert not list(DOCS.rglob('*.pdf'))
-print('PASS: public asset types, JSON public flags, referenced portraits, no raw PDFs/review archives; human approval still required.')
+print('PASS: public asset types, JSON public flags, referenced portraits and event photos, no raw PDFs/review archives; human approval still required.')
