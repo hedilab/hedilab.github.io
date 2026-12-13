@@ -1,0 +1,90 @@
+@font-face{font-family:Manrope;src:url(fonts/Manrope_700Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url(fonts/DMSans_400Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:DM;src:url(fonts/DMSans_700Bold.ttf);font-weight:700;font-display:swap}
+:root{--ink:#f1f6f7;--navy:#f7fafb;--text:#d6dfe2;--muted:#acbfc5;--accent:#62f5e2;--line:#26373b;--paper:#030609;--wash:#0c1619;--serif:Manrope,DM,sans-serif;--sans:DM,Arial,sans-serif;--pad:6vw;--width:82rem;color-scheme:dark;letter-spacing:-.012em}
+.site-header{border-top:none;background:#030609}
+.nav-wrap{max-width:none;min-height:6.3rem}
+.brand strong,.footer-brand{font-family:Manrope,DM,sans-serif;font-size:1.53rem;font-weight:700;letter-spacing:-.04em}
+.brand-accent{color:inherit}
+.brand small{font-size:.75rem;letter-spacing:0;color:var(--muted)}
+.brand-mark{margin-left:-6px}
+#main-nav a{font-size:.95rem}
+#main-nav a:hover{color:var(--accent);text-decoration:none}
+.menu-toggle,.btn,.reset{border-radius:2rem;border:1px solid #627177;padding:.55rem 1.15rem}
+.page-intro{padding:clamp(3rem,6vw,6.75rem) 0 2.8rem;margin-bottom:2rem}
+.page-intro h1{font-size:clamp(2.75rem,6.2vw,6.3rem);line-height:1.08;letter-spacing:-.055em;margin-bottom:1rem}
+h1,h2,h3,h4{font-family:Manrope,DM,sans-serif;font-weight:700;letter-spacing:-.032em;text-wrap:pretty}
+.section-heading h2,.pub-group h2{letter-spacing:-.035em;color:var(--accent)}
+.section{margin-top:3.6rem}
+.lead{font-size:1.14rem;max-width:65ch}
+h3 a,.paper h3 a{color:var(--navy)}
+h3 a:hover,.paper h3 a:hover{color:var(--accent)}
+.paper-meta,.timeline li,.paper-links .paper-link,.figure-type,.figure-links,.evidence-link,.note,.small,.paper-link.copy-bib,.tags,.project-facts dt,.project-papers,.visual figcaption,.director-contact,.director-main .role,.member-stage,.profile-source,.related-projects,.related-papers,.index-evidence,.figure-evidence,.index-row,.field label,.footer-bottom{font-size:.9rem}
+.paper p,.project-card p,.person-info p,.project-objectives p,.director-main .bio,.timeline li{font-size:1rem;line-height:1.6}
+.paper h3,.news-item h3{font-size:clamp(1.15rem,1.7vw,1.55rem);line-height:1.35;text-wrap:balance}
+.paper{padding-block:1.65rem}
+.paper:target,.research-detail:target,.project-card:target,.person-card:target{box-shadow:-4px 0 var(--accent);padding-left:1.1rem}
+.index-row{margin-block:.6rem}
+.field input,.field select,.bib-dialog,.bib-dialog textarea,.skip:focus{background:var(--wash);color:var(--ink);border:1px solid #405154;border-radius:9px}
+.field input,.field select{padding:.68rem;font-size:.95rem;min-width:0}
+.field,.paper,.project-card,.photo-event,.director-main,.person-info,.research-detail-grid>*,.two-grid>*{min-width:0}
+.reset{font-size:.95rem}
+select{appearance:none;padding-right:2rem!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='white'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-position:right .7rem center!important}
+.paper-art{max-width:54rem;margin-top:.7rem}
+.paper-art>summary,.project-papers summary,.figure-evidence summary,.advanced-filters summary{color:var(--accent);font-size:.95rem}
+.visual img{border-radius:.65rem;background:white}
+.visual{margin-top:1rem}
+.framework-section{max-width:68rem;margin:0 auto 3.2rem}
+.framework-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2rem}
+.framework-steps li{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1rem}
+.framework-steps p{grid-column:2}
+.topic-nav{gap:.7rem 2rem;font-size:1rem}
+.research-detail{padding-block:3rem}
+.project-card h3{font-size:1.45rem;line-height:1.35}
+.current-portfolio h3{font-size:clamp(1.55rem,2.7vw,2.45rem);max-width:45ch}
+.project-card .project-facts{padding:1.2rem 0;border-block:1px solid var(--line)}
+.current-portfolio .project-facts{grid-template-columns:1.4fr 1fr 1fr 1fr}
+.project-card .project-facts dd{font-size:1rem}
+.funding-axis,.funding-row{display:grid;grid-template-columns:minmax(15rem,29%) 1fr;gap:1rem;align-items:center}
+.funding-axis{color:var(--muted);font-size:.875rem}
+.funding-timeline ul{list-style:none;padding:0;margin:1rem 0}
+.funding-years{display:grid;grid-template-columns:repeat(var(--years),1fr)}
+.funding-years span{text-align:center}
+.funding-row{border-top:1px solid var(--line);padding:.85rem 0}
+.funding-label a{font-weight:700;color:var(--ink)}
+.funding-label a:hover{color:var(--accent)}
+.funding-label small{display:block;color:var(--muted);font-size:.875rem}
+.funding-track{height:2.4rem;position:relative;border-right:1px solid var(--line);background:linear-gradient(90deg,var(--line) 1px,transparent 1px) left center/calc(100% / var(--years)) 100%}
+.funding-bar,.timeline-key i{display:block;background:#7395a5;border-radius:5px}
+.funding-bar{position:absolute;height:.8rem;top:.8rem}
+.funding-bar.ongoing,.timeline-key i.ongoing{background:var(--accent)}
+.timeline-key,.timeline-key span{display:flex;gap:.6rem;align-items:center}
+.timeline-key{gap:1.5rem;color:var(--muted);font-size:.9rem;margin-bottom:.8rem}
+.timeline-key i{height:.65rem;width:1.2rem}
+.director-photo{aspect-ratio:192/204;border-radius:.65rem}
+.profile-fallback{color:var(--accent)}
+.person-card .profile-photo{border-radius:50%;aspect-ratio:1}
+.timeline li{grid-template-columns:minmax(9rem,20%) minmax(0,1fr)}
+.photo-empty{min-height:12rem}
+.news-item{padding-block:1.75rem}
+[lang=ko]{word-break:keep-all;overflow-wrap:anywhere;line-height:1.6}
+footer{margin-top:3rem;font-size:.96rem}
+.footer-brand img{width:36px;height:36px}
+@media(max-width:1150px){.nav-wrap{min-height:0}.current-portfolio .project-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.funding-row,.funding-axis{grid-template-columns:1fr;gap:.2rem}.funding-axis>span{display:none}.funding-track{height:1.6rem}.funding-bar{height:.6rem;top:.5rem}.funding-years{font-size:clamp(.75rem,2.7vw,.9rem)}}
+@media(max-width:800px){.nav-wrap{padding-block:.9rem}.page-intro{padding:2.5rem 0 2rem}.page-intro h1{font-size:clamp(2.15rem,9.5vw,4.65rem)}.section,.research-detail{margin-top:2rem}.framework-steps{grid-template-columns:1fr}.paper-links{gap:.6rem 1rem}.brand strong{font-size:1.23rem}.research-detail-grid{display:flex;flex-direction:column}.director-profile{grid-template-columns:1fr}.portrait-column{max-width:15rem}.timeline li{grid-template-columns:1fr;gap:.3rem}}
+@media(max-width:550px){.filters,.advanced-filters>div,.current-portfolio .project-facts,.project-card .project-facts{grid-template-columns:1fr}.reset{justify-self:start}.brand small{font-size:.67rem}.menu-toggle{padding:.45rem .85rem}.person-card{gap:1rem}.person-card .profile-photo{flex:0 0 3.5rem}.section-heading h2,.pub-group h2{font-size:1.6rem}}
+@media(max-width:370px){.funding-years span:nth-child(even){visibility:hidden}.brand small{display:none}}
+.btn.primary{color:#011613}.news-item h3 a{color:var(--navy)}.paper-links button:hover{text-decoration:underline}.footer-brand{display:inline-flex;align-items:center;gap:8px}a,button{overflow-wrap:anywhere}
+.profile-photo.director-photo{aspect-ratio:1750/2249}
+.person-card .profile-photo{flex:0 0 clamp(5.75rem,9vw,8.5rem);border-radius:10px;aspect-ratio:auto;background:transparent}
+.person-card .profile-photo:has(img:not([hidden])) .profile-fallback{display:none}
+.person-card .profile-photo img{position:static;width:100%;height:auto;border-radius:10px}
+.person-info .person-role{font-weight:700;color:var(--accent);margin:.45rem 0}
+.person-info h3{font-size:1.33rem}
+.person-info p{line-height:1.5}
+.archive-note{margin:1rem 0 2rem}
+.archive-note summary,.record-status{color:var(--accent)}
+.archive-note p{margin-top:.8rem;line-height:1.65;max-width:88ch}
+.paper[data-verified="false"] .record-status{color:#ebc283}
+@media(max-width:520px){.person-card .profile-photo{flex-basis:24vw}.person-info p{font-size:.95rem}.person-info .tags{gap:.5rem}}
