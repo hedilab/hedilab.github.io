@@ -52,11 +52,13 @@ jobs:
         run: python tests/photo_check.py
       - name: Verify local HTTP paths
         run: python tests/http_check.py
+      - name: Render and verify HEDI design
+        run: python build_pages.py --validated
       - name: Upload Pages artifact
         if: env.HEDI_DEPLOY == 'true'
         uses: actions/upload-pages-artifact@v5.0.0
         with:
-          path: docs
+          path: _hedi_pages
   deploy:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && vars.HEDI_AUTO_DEPLOY == 'true'))
     needs: build
